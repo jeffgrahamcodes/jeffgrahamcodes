@@ -14,7 +14,6 @@ I'm heading back into full-time engineering, aiming at forward deployed and AI e
 **Shipped: cloud and production**
 
 - [**EventFlow**](https://github.com/jeffgrahamcodes/eventflow): event-driven order processing on AWS serverless. EventBridge, SQS, Lambda, DynamoDB, CDK, typed events with Pydantic, ADRs for the decisions.
-- [**Secure Cloud Platform**](https://github.com/jeffgrahamcodes/secure-cloud-platform): three microservices taken from Docker to a multi-AZ EKS cluster, with the VPC and cluster in Terraform.
 - [**Hall-Waze**](https://github.com/jeffgrahamcodes/student-tracking-app): a hall pass system teachers at my school actually used. React, Firebase, role-based access, Excel schedule imports.
 
 **Stack I reach for:** Python, TypeScript, Node, React/Next.js, AWS (CDK and Terraform), DynamoDB, Firebase, GitHub Actions
